@@ -1,13 +1,7 @@
-
-// 1. OBJECTS AND ARRAYS
-
 let students = [
     {id: 1, name: "Asha", subject: "Computer Science", mark: 92},
     {id: 2, name: "Ravi", subject: "Mathematics", mark: 84}
 ];
-
-
-// 2. FUNCTION TO CALCULATE GRADE
 
 function getGrade(mark) {
     if (mark >= 90) return "A+";
@@ -17,9 +11,6 @@ function getGrade(mark) {
     if (mark >= 50) return "D";
     return "Needs practice";
 }
-
-
-// 3. ADD STUDENT
 
 function addStudent() {
 
@@ -63,9 +54,6 @@ function addStudent() {
     calculateStats();
 }
 
-
-// 4. DISPLAY STUDENTS
-
 function displayStudents(list = students) {
 
     let output = "";
@@ -90,9 +78,6 @@ function displayStudents(list = students) {
         output || "No records found";
 }
 
-
-// HELPER FUNCTION TO DISPLAY TEXT SAFELY
-
 function escapeHTML(value) {
 
     return String(value).replace(/[&<>"']/g, function(char) {
@@ -105,9 +90,6 @@ function escapeHTML(value) {
         }[char];
     });
 }
-
-
-// 5. SEARCH STUDENT
 
 function searchStudent() {
 
@@ -124,9 +106,6 @@ function searchStudent() {
     displayStudents(result);
 }
 
-
-// 6. DELETE STUDENT
-
 function deleteStudent(id) {
 
     students = students.filter(function(s) {
@@ -138,9 +117,6 @@ function deleteStudent(id) {
 
     alert("Student Deleted Successfully");
 }
-
-
-// 7. CALCULATE STATISTICS
 
 function calculateStats() {
 
@@ -163,9 +139,6 @@ function calculateStats() {
     `;
 }
 
-
-// 8. EXPORT JSON FILE
-
 function exportJSON() {
 
     let jsonText = JSON.stringify(students, null, 2);
@@ -185,9 +158,6 @@ function exportJSON() {
 
     URL.revokeObjectURL(url);
 }
-
-
-// 9. IMPORT JSON FILE
 
 async function importJSON() {
 
@@ -238,9 +208,6 @@ async function importJSON() {
     }
 }
 
-
-// 10. RESET DATA
-
 function resetData() {
 
     students = [
@@ -257,8 +224,6 @@ function resetData() {
     alert("Sample Data Restored");
 }
 
-
-// 11. INITIAL DISPLAY
 
 displayStudents();
 calculateStats();
