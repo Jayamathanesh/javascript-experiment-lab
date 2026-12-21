@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Record Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Record Explorer</h1>
+
+    <input type="number" id="id" placeholder="Student ID">
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="subject" placeholder="Subject">
+    <input type="number" id="mark" placeholder="Mark">
+
+    <button onclick="addStudent()">Add Student</button>
+
+    <br><br>
+
+    <input type="text" id="search" placeholder="Search student">
+    <button onclick="searchStudent()">Search</button>
+    <button onclick="displayStudents()">Show All</button>
+
+    <h2>Student Records</h2>
+    <div id="records"></div>
+
+    <h2>Statistics</h2>
+    <div id="stats"></div>
+
+    <button onclick="exportJSON()">Export JSON</button>
+
+    <input type="file" id="fileInput" accept=".json">
+    <button onclick="importJSON()">Import JSON</button>
+
+    <button onclick="resetData()">Reset Data</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
